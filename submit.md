@@ -8,7 +8,7 @@ largeimage: "/assets/Images/tina_candle.png"
 ---
 Spark to Flame is a journal dedicated to collaborative poetry. We pair poets to co-author poetry anonymously through submissions of poetry fragments (sparks). If a fragment is accepted, it is then sent to another author, who turns it into a cohesive poem (flame). You can choose to submit a spark and write off of someone else’s spark, or to only submit a spark. We also accept polished, co-authored poetry submissions.
 
-Submissions for Issue Eight are closed!
+Submissions for Issue Nine open February 13, 2027!
 
 <!--Please use this [Google Form](https://forms.gle/R8Mn2xL83NGA1HFb6) to submit. If you have issues, email us at s2fjournal at gmail.com.-->
 
@@ -18,14 +18,14 @@ NOTE: We nominate for Best of Net. Please let us know if you don't want to be co
 
 # FAQ
 
-### What is your timeline for Issue Eight?
-* August 15, 2026: Submissions open
-* October 11, 2026: Submissions close
-* October 18 - October 31, 2026: Responses sent out
+### What is your timeline for Issue Nine?
+* February 13, 2027: Submissions open
+* April 10, 2027: Submissions close
+* April 17 - May 1, 2027: Responses sent out
   * Poets accepted to write a flame will have one week to accept their spark.
-* November 29, 2026: Flames due
-* November 30 - December 6, 2026: If needed, period for communication about edits between EIC and flame writer.
-* December 13, 2025: Publication of Issue Eight
+* June 1, 2027: Flames due
+* June 1 to 8, 2027: If needed, period for communication about edits between EIC and flame writer.
+* June 13, 2027: Publication of Issue Nine
 
 <!---
 ### What is your timeline for Issue Six?
